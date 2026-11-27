@@ -10,11 +10,6 @@ Repositori kumpulan praktikum mata kuliah **Pengembangan Aplikasi Perangkat Berg
 | Modul 09 | DataStore & Room | [`modul-9/`](modul-9/) |
 | Modul 10 | Location Services & Permission | [`modul-10/`](modul-10/) |
 
-## Catatan
-
-- Laporan, PDF, screenshot, dan file pendukung lain tidak disertakan dalam repositori ini.
-- Setiap folder modul memiliki README dan proyek Android Studio yang dapat dijalankan secara terpisah.
-
 ## Penulis
 
 - **Nama:** Naufal Abiyyu Arhab
