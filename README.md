@@ -8,6 +8,7 @@ Repositori kumpulan praktikum mata kuliah **Pengembangan Aplikasi Perangkat Berg
 |---|---|---|
 | Modul 08 | Coroutines & Flow | [`modul-8/`](modul-8/) |
 | Modul 09 | DataStore & Room | [`modul-9/`](modul-9/) |
+| Modul 10 | Location Services & Permission | [`modul-10/`](modul-10/) |
 
 ## Catatan
 
